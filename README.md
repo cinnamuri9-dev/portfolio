@@ -1,6 +1,6 @@
 # Chaitanya Innamuri — Project Portfolio
 
-Two solo-built, full-stack AI products — each taken from idea to a deployed, working app. Case studies below cover the product thinking and engineering decisions in depth without exposing the underlying source code.
+Full-stack AI products — each taken from idea to a deployed, working app. Case studies below cover the product thinking and engineering decisions in depth without exposing the underlying source code.
 
 ---
 
